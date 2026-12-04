@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/brasswork/__init__.py
+src/brasswork/__main__.py
+src/brasswork/cli.py
+src/brasswork/drafter.py
+src/brasswork/ingest.py
+src/brasswork/rules.py
+src/brasswork.egg-info/PKG-INFO
+src/brasswork.egg-info/SOURCES.txt
+src/brasswork.egg-info/dependency_links.txt
+src/brasswork.egg-info/entry_points.txt
+src/brasswork.egg-info/requires.txt
+src/brasswork.egg-info/top_level.txt
+tests/test_pipeline.py
